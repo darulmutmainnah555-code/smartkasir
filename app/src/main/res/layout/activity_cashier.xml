@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Judul -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Menu Kasir"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Pilih Produk -->
+    <Spinner
+        android:id="@+id/spinnerProduk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Harga Produk -->
+    <TextView
+        android:id="@+id/tvHarga"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Harga: Rp 0"
+        android:textSize="16sp"
+        android:layout_marginTop="8dp" />
+
+    <!-- Jumlah -->
+    <EditText
+        android:id="@+id/etJumlah"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Jumlah"
+        android:inputType="number"
+        android:layout_marginTop="8dp" />
+
+    <!-- Tambah -->
+    <Button
+        android:id="@+id/btnTambah"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tambah"
+        android:layout_marginTop="12dp" />
+
+    <!-- Total -->
+    <TextView
+        android:id="@+id/tvTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total: Rp 0"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="12dp" />
+
+    <!-- Uang Bayar -->
+    <EditText
+        android:id="@+id/etBayar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Uang Dibayar"
+        android:inputType="number"
+        android:layout_marginTop="8dp" />
+
+    <!-- Bayar -->
+    <Button
+        android:id="@+id/btnBayar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bayar"
+        android:layout_marginTop="8dp" />
+
+    <!-- Kembalian -->
+    <TextView
+        android:id="@+id/tvKembalian"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kembalian: Rp 0"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>
