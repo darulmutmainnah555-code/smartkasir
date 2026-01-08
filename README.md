@@ -15,13 +15,13 @@ Aplikasi ini dibuat untuk keperluan tugas/UAS dengan fokus pada fungsi inti kasi
 Aplikasi memiliki 1 akun (Admin) dan 5 menu utama yang seluruhnya berfungsi dengan baik:
 
 ### 🔐 Login
-![Login](screenshots/login.png)
+![Login](screenshots/login.jpeg)
 Login menggunakan akun admin
 Username: admin
 Password: admin123
 
 ### 🏠 Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard.jpeg)
 Menampilkan menu utama di tengah layar:
 Kasir
 Produk
@@ -107,4 +107,5 @@ CRUD produk
 Manajemen stok
 Multi-user (Admin & Kasir)
 Tampilan UI lebih menarik
+
 
